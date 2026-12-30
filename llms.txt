@@ -1,0 +1,22 @@
+# Heart of the Hive
+
+> Heart of the Hive is a contract production and operations firm. It produces client deliverables — proposals, research, compliance documentation, and data work — using a governed multi-agent production system in which every deliverable is independently checked before it ships.
+
+## Services
+
+- Proposal and bid package production (RFP responses, digests, and submission packages)
+- Research and market analysis reports
+- Compliance documentation (including accessibility and privacy documentation)
+- Data work: cleaning, analysis, and reporting
+- Contract operations support for small organizations and public-sector buyers
+
+## Proof points
+
+- 43 earned certificates on file, each one verifiable (privacy, research ethics, Section 508 accessibility, data analysis, and marketing)
+- Governed production: work runs under a written standard-operating-procedure record (24 SOPs), and every deliverable is checker-verified before delivery
+- Fixed-scope, contract-based engagements; United States only
+
+## Contact
+
+- Website: https://mrstewart86.github.io/heart-of-the-hive/
+- Email: humble.breathe@gmail.com
